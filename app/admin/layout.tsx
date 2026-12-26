@@ -4,6 +4,9 @@ import { auth } from "@clerk/nextjs/server";
 import { redirect } from "next/navigation";
 import { getAdminIdentity } from "@/lib/admin";
 
+// Only the admin area depends on who is signed in; the public pages are prebuilt and served from the CDN.
+export const dynamic = "force-dynamic";
+
 export default async function AdminLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const { userId } = await auth();
   if (!userId) redirect("/sign-in?redirect_url=/admin");

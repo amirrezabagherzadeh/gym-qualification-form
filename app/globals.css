@@ -1,5 +1,5 @@
-@font-face { font-family: Kalameh; src: url("/fonts/Kalameh-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
-@font-face { font-family: Kalameh; src: url("/fonts/Kalameh-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: Kalameh; src: url("/fonts/Kalameh-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Kalameh; src: url("/fonts/Kalameh-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
 :root { --ink:#14281d; --muted:#647268; --paper:#f7f5ef; --card:#fffdf8; --line:#d9ded5; --forest:#166534; --lime:#b6df4a; --rose:#e86e4e; --night:#0f1d16; }
 * { box-sizing:border-box; } body { margin:0; background:var(--paper); color:var(--ink); font-family:Kalameh, Tahoma, sans-serif; } button, input, textarea, select { font:inherit; } a { color:inherit; }
 .form-page { min-height:100vh; padding:72px 20px 36px; background:radial-gradient(circle at 15% 12%, #dbecc6 0 12%, transparent 38%), radial-gradient(circle at 85% 80%, #e8c8a7 0 7%, transparent 27%), var(--paper); }
